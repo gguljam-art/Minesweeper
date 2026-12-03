@@ -1,0 +1,29 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# Build artifacts
+x64/
+Win32/
+Debug/
+Release/
+Project1/x64/
+Project1/Debug/
+Project1/Release/
+
+# Compiled / Intermediate files
+*.obj
+*.tlog
+*.log
+*.pdb
+*.ilk
+*.idb
+*.exe
+*.dll
+*.lib
+*.pch
+*.ipch
+*.recipe
+*.lastbuildstate

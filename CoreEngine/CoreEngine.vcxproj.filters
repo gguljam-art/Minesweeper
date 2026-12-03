@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="core">
+      <UniqueIdentifier>{11111111-1111-1111-1111-111111111101}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\actor">
+      <UniqueIdentifier>{11111111-1111-1111-1111-111111111102}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\frame">
+      <UniqueIdentifier>{11111111-1111-1111-1111-111111111103}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\gameinstance">
+      <UniqueIdentifier>{11111111-1111-1111-1111-111111111104}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\hud">
+      <UniqueIdentifier>{11111111-1111-2222-1111-111111111105}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\hud\widget">
+      <UniqueIdentifier>{11111111-1111-1111-1111-111111111106}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="core\world">
+      <UniqueIdentifier>{11111111-1111-1111-1111-111111111107}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="core\frame\Frame.cpp">
+      <Filter>core\frame</Filter>
+    </ClCompile>
+    <ClCompile Include="core\hud\widget\Button.cpp">
+      <Filter>core\hud\widget</Filter>
+    </ClCompile>
+    <ClCompile Include="core\hud\widget\ImageBox.cpp">
+      <Filter>core\hud\widget</Filter>
+    </ClCompile>
+    <ClCompile Include="core\hud\widget\TextBox.cpp">
+      <Filter>core\hud\widget</Filter>
+    </ClCompile>
+    <ClCompile Include="core\world\GameWorld.cpp">
+      <Filter>core\world</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="core\actor\Actor.h">
+      <Filter>core\actor</Filter>
+    </ClInclude>
+    <ClInclude Include="core\frame\Frame.h">
+      <Filter>core\frame</Filter>
+    </ClInclude>
+    <ClInclude Include="core\gameinstance\GameInstance.h">
+      <Filter>core\gameinstance</Filter>
+    </ClInclude>
+    <ClInclude Include="core\hud\HUD.h">
+      <Filter>core\hud</Filter>
+    </ClInclude>
+    <ClInclude Include="core\hud\widget\Box.h">
+      <Filter>core\hud\widget</Filter>
+    </ClInclude>
+    <ClInclude Include="core\hud\widget\Button.h">
+      <Filter>core\hud\widget</Filter>
+    </ClInclude>
+    <ClInclude Include="core\hud\widget\HorizontalBox.h">
+      <Filter>core\hud\widget</Filter>
+    </ClInclude>
+    <ClInclude Include="core\hud\widget\ImageBox.h">
+      <Filter>core\hud\widget</Filter>
+    </ClInclude>
+    <ClInclude Include="core\hud\widget\TextBox.h">
+      <Filter>core\hud\widget</Filter>
+    </ClInclude>
+    <ClInclude Include="core\hud\widget\VerticalBox.h">
+      <Filter>core\hud\widget</Filter>
+    </ClInclude>
+    <ClInclude Include="core\hud\widget\Widget.h">
+      <Filter>core\hud\widget</Filter>
+    </ClInclude>
+    <ClInclude Include="core\world\GameWorld.h">
+      <Filter>core\world</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
